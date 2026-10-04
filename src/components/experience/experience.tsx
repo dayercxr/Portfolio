@@ -21,8 +21,8 @@ export const Experience: FC = () => {
         <ol className='relative border-l border-muted-foreground pl-7.5'>
           {experiences.map((experience) => (
             <li key={experience.organization} className='mb-10 last:mb-0'>
-              <span className='absolute -left-1.75 mt-1.5 size-3 rounded-full border-2 border-background bg-sky-500' />
-              <p className='text-sm font-mono font-bold text-sky-500'>
+              <span className='absolute -left-1.75 mt-1.5 size-3 rounded-full border-2 border-background bg-indigo-500' />
+              <p className='text-sm font-bold text-indigo-500'>
                 {experience.startDate} - {experience.endDate}
               </p>
               <div className='flex items-center gap-2'>
