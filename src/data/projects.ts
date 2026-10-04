@@ -1,7 +1,6 @@
 import { Technology } from "@/constants/technologies.ts";
 import { type TechnologyData } from "@/data/skills";
 import { Icons, type IconTypes } from "@/constants/icons.ts";
-import { Images } from "@/constants/images";
 
 interface ProjectData {
   projectName: string;
@@ -27,7 +26,6 @@ export const ProjectsData = {
     {
       projectName: "Sprout",
       description: "Light-weight web application for Cryptocurrency Analysis.",
-      image: Images.SPROUT_PREVIEW,
       technologies: [
         { name: Technology.REACT, icon: Icons.REACT },
         { name: Technology.NEXTJS, icon: Icons.NEXTJS },
@@ -41,11 +39,6 @@ export const ProjectsData = {
           link: "https://github.com/dayercher005/Sprout",
           icon: Icons.GITHUB,
           label: "Repository"
-        },
-        {
-          link: "https://sprout-jade.vercel.app",
-          icon: Icons.EXTERNAL_LINK,
-          label: "Live Preview"
         }
       ],
       status: "In Progress"
