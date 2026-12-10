@@ -14,15 +14,22 @@ export const Navbar: FC = () => {
 
       <div className='flex items-center justify-center gap-2.5'>
         <Button
+          asChild
           className='border-none bg-zinc-600 hover:cursor-pointer'
           variant='outline'
           size='icon'
         >
-          <a target='_blank' href={github}>
+          <a
+            target='_blank'
+            href={github}
+            rel='noopener noreferrer'
+            aria-label='Github Profile'
+          >
             <img src={Icons.GITHUB} />
           </a>
         </Button>
         <Button
+          asChild
           className='border-none bg-zinc-600 hover:cursor-pointer'
           variant='outline'
           size='icon'
@@ -31,7 +38,12 @@ export const Navbar: FC = () => {
             <img src={Icons.LINKEDIN} />
           </a>
         </Button>
-        <Button variant='outline' size='lg' className='hover:cursor-pointer'>
+        <Button
+          variant='outline'
+          size='lg'
+          className='hover:cursor-pointer'
+          asChild
+        >
           <a href={resumePath} download={resumeName}>
             Resume
           </a>

@@ -42,6 +42,18 @@ export const Education: FC = () => {
               <p className='text-sm font-semibold text-muted-foreground'>
                 {education.school}
               </p>
+              {education.courseworkStatus && (
+                <div className='mt-5.5'>
+                  <h2 className='text-sm font-bold'>Relevant Coursework:</h2>
+                  <p className='text-sm'>
+                    {education.relevantCoursework?.map((course) => (
+                      <p>
+                        {course.code} - {course.title}
+                      </p>
+                    ))}
+                  </p>
+                </div>
+              )}
             </li>
           ))}
         </ol>
