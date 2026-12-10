@@ -3,12 +3,19 @@ interface EducationListData {
   educations: EducationData[];
 }
 
+interface EducationCourseWorkData {
+  code: string;
+  title: string;
+}
+
 interface EducationData {
   school: string;
   course: string;
   startDate: string;
   endDate: string;
   status: boolean;
+  courseworkStatus: boolean;
+  relevantCoursework?: EducationCourseWorkData[];
 }
 
 export const EducationData: EducationListData = {
@@ -17,16 +24,22 @@ export const EducationData: EducationListData = {
     {
       school: "National University of Singapore (NUS)",
       course: "Bachelor of Computing, Computer Science",
-      startDate: "July 2026",
-      endDate: "July 2030",
-      status: true
+      startDate: "August 2026",
+      endDate: "August 2030",
+      status: true,
+      courseworkStatus: true,
+      relevantCoursework: [
+        { code: "CS1101S", title: "Programming Methodology I" },
+        { code: "CS1231S", title: "Discrete Structures" }
+      ]
     },
     {
       school: "Dunman High School",
       course: "Singapore-Cambridge GCE A-Level",
       startDate: "February 2022",
       endDate: "November 2023",
-      status: false
+      status: false,
+      courseworkStatus: false
     }
   ]
 };

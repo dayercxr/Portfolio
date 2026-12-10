@@ -19,7 +19,7 @@ export const ExperienceData = {
   title: "Experience",
   experiences: [
     {
-      position: "Software Engineer",
+      position: "Software Engineer Intern",
       organization: "RSAF Agile Innovation Digital (RAiD)",
       role: "Internship",
       startDate: "March 2026",
