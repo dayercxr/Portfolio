@@ -47,7 +47,9 @@ export const Experience: FC = () => {
               </p>
               <ul className='list-disc pb-6.5 mt-2 max-w-2xl text-pretty text-sm leading-relaxed text-foreground'>
                 {experience.scope.map((scope) => (
-                  <li className='ml-5 pb-1.5 font-medium italic'>{scope}</li>
+                  <li className='ml-5 pb-1.5 font-medium italic first:list-none first:font-bold first:text-1.5rem'>
+                    {scope}
+                  </li>
                 ))}
               </ul>
 
